@@ -15,9 +15,38 @@
 <th>Vista de águila: Las personas fanáticas de los juegos de acción tienen mayor sensibilidad para distinguir los cambios sutiles en el brillo de una imagen.</th>
 </tr>
 </table>
+<h3>Las consolas utilizadas</h3>
+<ul> 
+<li>Nintendo Switch</li>
+<li>Xbox 360</li>
+<li>Playstation</li>
+<li>Playstation 3</li>
+<li>Xbox One</li>
+<li>Nintendo DS</li>
+<li>Atari 3600</li>
+<li>Gamecube</li>
+<li>Nintendo 64</li>
+<li>Sega Saturn</li>
+<li>Wii</li>
+<li>Sega Dreamcast</li>
+<li>Playstation 2</li>
+<li>GameBoy Micro</li>
+</ul>
+<h3>Paises con mayor influencia de videojuegos</h3>
+<ul>
+<li>China</li>
+<li>Estados Unidos</li>
+<li>Japón</li>
+<li>Corea del Sur</li>
+<li>Alemania</li>
+<li>Reino Unido</li>
+<li>Francia</li>
+<li>Canadá</li>
+<li>Italia</li>
+<li>España</li>
+</ul>
 
 <h1>Colaboradores</h1>
-
 Estudiantes de ingeniería en las ciencias de la computación.
 <table>
 <tr>
@@ -54,35 +83,6 @@ Estudiantes de ingeniería en las ciencias de la computación.
 <th><p>Teléfono: 0974542521</p></th>
 </tr>
 </table>
-<h3>Las consolas utilizadas</h3>
-<ul> 
-<li>Nintendo Switch</li>
-<li>Xbox 360</li>
-<li>Playstation</li>
-<li>Playstation 3</li>
-<li>Xbox One</li>
-<li>Nintendo DS</li>
-<li>Atari 3600</li>
-<li>Gamecube</li>
-<li>Nintendo 64</li>
-<li>Sega Saturn</li>
-<li>Wii</li>
-<li>Sega Dreamcast</li>
-<li>Playstation 2</li>
-<li>GameBoy Micro</li>
-</ul>
-<h3>Paises con mayor influencia de videojuegos</h3>
-<ul>
-<li>China</li>
-<li>Estados Unidos</li>
-<li>Japón</li>
-<li>Corea del Sur</li>
-<li>Alemania</li>
-<li>Reino Unido</li>
-<li>Francia</li>
-<li>Canadá</li>
-<li>Italia</li>
-<li>España</li>
-</ul>
+
 <p>Para mayor informacion de nuestro proyecto visita el siguiente enlace:</p>
 <a href="https://josuemoralesgarrix.wixsite.com/my-site-1">Información del proyecto</a>
