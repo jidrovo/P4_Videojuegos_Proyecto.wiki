@@ -84,5 +84,5 @@ Estudiantes de ingeniería en las ciencias de la computación.
 <li>Italia</li>
 <li>España</li>
 </ul>
-<p>Para mayor informacion de nuestro proyecto visita nuestra pagina web:</p>
+<p>Para mayor informacion de nuestro proyecto visita el siguiente enlace:</p>
 <a href="https://josuemoralesgarrix.wixsite.com/my-site-1">Información del proyecto</a>
