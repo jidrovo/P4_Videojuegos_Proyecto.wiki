@@ -61,7 +61,6 @@ Estudiantes de ingeniería en las ciencias de la computación.
 <th><img src="https://scontent.fuio10-1.fna.fbcdn.net/v/t1.0-0/c52.0.206.206a/p206x206/132259414_3879900255356466_2226409166830026966_o.jpg?_nc_cat=101&ccb=2&_nc_sid=da31f3&_nc_ohc=aOOPom8Y3MwAX-Epgf-&_nc_ht=scontent.fuio10-1.fna&tp=27&oh=4c35d7bd9ff11aa70a238e8986feb4b5&oe=6021C26C" width="280" height="300"></th>
 
 <th><img src="https://scontent.fuio10-1.fna.fbcdn.net/v/t1.0-0/c0.40.206.206a/p206x206/36483022_410623652771469_5650770153588129792_o.jpg?_nc_cat=108&ccb=2&_nc_sid=da31f3&_nc_ohc=2XY0ErzWI1cAX_fEiD-&_nc_ht=scontent.fuio10-1.fna&tp=27&oh=a46a827286c679b6428dc4b0d5772da5&oe=60251236" width="380" height="280"></th>
-
 <th><img src="https://pbs.twimg.com/media/EtyzUoJXcAU3URk?format=jpg&name=large" width="280" height="200"></th>
 </tr>
 <tr>
